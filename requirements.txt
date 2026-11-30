@@ -1,0 +1,7 @@
+Flask
+PyPDF2
+python-docx
+gunicorn
+Flask-SQLAlchemy
+Flask-Login
+reportlab
